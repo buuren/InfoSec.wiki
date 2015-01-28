@@ -12,6 +12,8 @@ Resources:
 
 https://cisofy.com/downloads/
 
+http://training.muk.ua/courses/linux_freebsd/393/
+
 Linux troubleshooting tools 
 Tools
 Common troubleshooting tools
