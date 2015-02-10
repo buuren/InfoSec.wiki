@@ -10,7 +10,6 @@ UDP:
 
 netstat –anp | grep udp
 
-
 Scan your SSH keys:
 
 dir /root/.ssh
