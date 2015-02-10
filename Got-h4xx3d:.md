@@ -1,3 +1,6 @@
+1) Inform users about planned technical maintenance, shutdown box. Boot from reliable livecd. And start all those stuff. If shutting down box is not possible/dont have time to wait, make your own binaries zip, wget and use them. (never trust binaries if you think you were hacked).
+ 
+
 /usr/bin/passwd
 
 Scan suspicious ports on target:
