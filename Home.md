@@ -8,6 +8,8 @@ http://sectooladdict.blogspot.ru/2014/02/wavsep-web-application-scanner.html
 
 http://linux-audit.com/
 
+https://code.google.com/p/checklistlinux/downloads/detail?name=checklist-2.0.6-EN.tar&can=2&q=
+
 Resources:
 
 https://cisofy.com/downloads/
