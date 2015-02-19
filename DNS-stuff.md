@@ -10,3 +10,5 @@
 * host site.ru ns.site.ru
 * host -l site.ru ns.site.ru
 * host with brute
+
+* http://searchdns.netcraft.com/?host=netcraft.com&x=10&y=13
