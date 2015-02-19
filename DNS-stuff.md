@@ -9,3 +9,4 @@
 * host -t ns site.ru
 * host site.ru ns.site.ru
 * host -l site.ru ns.site.ru
+* host with brute
