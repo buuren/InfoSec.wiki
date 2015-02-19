@@ -1,6 +1,11 @@
-nslookup -type=ns/mx/soa/any site.ru
+/etc/resolv.conf
 
-dig site.ru ns
+* nslookup -type=ns/mx/soa/any site.ru
 
-dig @dns1.netbreeze.net site.ru -t MX (axfr)
+* dig site.ru ns
+* dig @dns1.netbreeze.net site.ru -t MX (axfr)
 
+* host: nslookup + dig
+* host -t ns site.ru
+* host site.ru ns.site.ru
+* host -l site.ru ns.site.ru
