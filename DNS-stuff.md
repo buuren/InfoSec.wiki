@@ -12,3 +12,7 @@
 * host with brute
 
 * http://searchdns.netcraft.com/?host=netcraft.com&x=10&y=13
+
+* dmitry 
+
+* dnsenum
